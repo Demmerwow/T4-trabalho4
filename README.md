@@ -47,7 +47,10 @@ Este é o projeto final integrador da disciplina de Desenvolvimento Web. Consist
 
 📸 Screenshots
 
-(Cole aqui os prints do seu site: Home, Cursos com o botão de interesse, e a página 404)
+<img width="1700" height="965" alt="Captura de tela 2026-12-06 182859" src="https://github.com/user-attachments/assets/975cabff-6c12-4d74-a1de-3eec167e327a" />
+
+<img width="1672" height="956" alt="Captura de tela 2026-12-06 182922" src="https://github.com/user-attachments/assets/55a2bcaa-bfc5-449e-aba5-42261b9b9f8d" />
+
 
 ## 🌐 Deploy
 O projeto está disponível em: [https://t4-trabalho4.vercel.app](https://t4-trabalho4.vercel.app)
