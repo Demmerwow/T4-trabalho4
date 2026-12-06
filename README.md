@@ -1,16 +1,57 @@
-# React + Vite
+# 🦇 IAS React App - Trabalho 4
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-Currently, two official plugins are available:
+## 📖 Descrição do Projeto
+Este é o projeto final integrador da disciplina de Desenvolvimento Web. Consiste em uma aplicação web completa desenvolvida em **React** para o **Instituto Arkham do Saber (IAS)**. O projeto evolui o site institucional criado nas trilhas anteriores, adicionando roteamento, componentes reutilizáveis, consumo de API e gerenciamento de estado global.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Tecnologias Utilizadas
+- **React (Vite)**
+- **React Router DOM** (para navegação)
+- **Context API** (para estado global)
+- **LocalStorage** (para persistência de dados)
+- **CSS Puro** (estilização customizada com Flexbox e Grid)
 
-## React Compiler
+## ⚙️ Funcionalidades Implementadas
+- **Página Inicial:** Consumo de API pública (`type.fit`) com frase motivacional, controle de carregamento (loading) e tratamento de erro.
+- **Página de Cursos:** Lista dinâmica de cursos com filtro por turno. Sistema de "Carrinho de Interesse" (adicionar/remover) salvo no LocalStorage.
+- **Página de Professores:** Cards com as informações do corpo docente.
+- **Página de Contato:** Formulário com validação HTML5.
+- **Página 404:** Rota de fallback para páginas não encontradas.
+- **Estado Global (Context API):** O contador de interesses no Header é atualizado em tempo real quando um curso é selecionado.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Instalação e Execução
 
-## Expanding the Oxlint configuration
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/SEU_USUARIO/T4-trabalho4.git
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+2. Entre na pasta do projeto:
+   bash
+
+   cd T4-trabalho4
+
+3. Instale as dependências:
+   bash
+
+   npm install
+
+4. Inicie o servidor local:
+   bash
+
+   npm run dev
+
+5. Acesse http://localhost:5173 no navegador.
+
+📸 Screenshots
+
+(Cole aqui os prints do seu site: Home, Cursos com o botão de interesse, e a página 404)
+
+## 🌐 Deploy
+O projeto está disponível em: [https://t4-trabalho4.vercel.app](https://t4-trabalho4.vercel.app)
+
+👥 Autor
+
+    [LUCIANO REBOUÇAS DE SANTANA CERQUEIRA]
